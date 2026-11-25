@@ -102,10 +102,16 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .focus{padding-left:1.3rem;margin-bottom:1.25rem}
 .focus li{margin-bottom:.6rem;max-width:64ch}
 .contact-list{list-style:none;padding:0;max-width:640px}
-.contact-list li{display:flex;gap:1.5rem;align-items:baseline;padding:.9rem 0;border-top:1px solid var(--mask)}
+.contact-list li{display:grid;grid-template-columns:1.5rem 6.5rem minmax(0,1fr);gap:1rem;align-items:center;padding:.9rem 0;border-top:1px solid var(--mask)}
 .contact-list li:last-child{border-bottom:1px solid var(--mask)}
-.contact-list span{min-width:6.5rem;color:var(--silk-dim)}
+.contact-list span{min-width:0;color:var(--silk-dim)}
 .contact-list a{font-weight:600;font-size:1.25rem;word-break:break-word}
+.contact-icon{width:1.5rem;height:1.5rem;fill:none;stroke:var(--copper);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.whatsapp-icon{stroke:none}
+.whatsapp-mark{fill:#25D366}
+.whatsapp-phone{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.linkedin-icon{fill:#0A66C2;stroke:none}
+.linkedin-icon text{fill:#fff;font:700 14px Arial,sans-serif}
 @media (max-width:760px){.photo{position:static;max-width:280px}}
 .cgrid{display:grid;gap:1.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .cgrid figure{background:var(--board-deep);border-top:4px solid var(--copper);border-radius:0 0 8px 8px;padding:.9rem}
@@ -310,7 +316,7 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
   h2{font-size:1.8rem;margin-bottom:1.25rem}
   h3{font-size:1.4rem}
   .exp li{padding-left:1.5rem}
-  .contact-list li{align-items:flex-start;flex-direction:column;gap:.2rem;padding:.75rem 0}
+  .contact-list li{grid-template-columns:1.5rem 5.5rem minmax(0,1fr);gap:.65rem;align-items:center;padding:.75rem 0}
   .contact-list span{min-width:0}
   .contact-list a{font-size:1rem;overflow-wrap:anywhere}
   .gal-head{padding:2.5rem 0 .75rem}
