@@ -85,3 +85,15 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .contact-list span{min-width:6.5rem;color:var(--silk-dim)}
 .contact-list a{font-weight:600;font-size:1.25rem;word-break:break-word}
 @media (max-width:760px){.about-grid{grid-template-columns:1fr}.photo{position:static;max-width:280px}}
+.cgrid{display:grid;gap:1.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.cgrid figure{background:var(--board-deep);border-top:4px solid var(--copper);border-radius:0 0 8px 8px;padding:.9rem}
+.cgrid img{display:block;width:100%;height:auto;border-radius:4px;background:#fff}
+.cgrid figcaption{padding:.9rem .3rem .2rem;font-size:1.15rem;line-height:1.35;font-weight:500}
+.cgrid figcaption small{display:block;color:var(--silk-dim);font-size:1rem;font-weight:400;margin-top:.25rem}
+.more-cert{margin-top:2rem;color:var(--silk-dim)}
+.photo img{object-position:50% 20%}
+.vids{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:1.25rem}
+.vframe{position:relative;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden;border:2px solid var(--copper)}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vids figcaption{margin-top:.5rem;font-size:1.05rem;color:var(--silk-dim)}
+.vids figcaption a{margin-left:.5rem}
