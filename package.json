@@ -1,0 +1,29 @@
+{
+  "name": "ntow-portfolio",
+  "version": "1.0.0",
+  "description": "Static, multi-page portfolio for Emmanuel Akyea Ntow. Open `index.html` to browse the site; the navigation links to separate pages for projects, experience, education, certificates, skills and contact.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "npx serve dist -p 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xettak1/portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/xettak1/portfolio/issues"
+  },
+  "homepage": "https://github.com/xettak1/portfolio#readme",
+  "devDependencies": {
+    "cssnano": "^8.0.10",
+    "glob": "^14.0.6",
+    "sharp": "^0.35.5",
+    "terser": "^5.51.4",
+    "serve": "^14.2.4"
+  }
+}

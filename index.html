@@ -11,6 +11,10 @@
 <link rel="stylesheet" href="style.css">
 <script src="nav.js" defer></script>
 <script src="motion.js" defer></script>
+  <link rel="preload" as="image" href="photo.avif" type="image/avif" fetchpriority="high">
+  <link rel="preload" as="image" href="photo.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="font" href="https://fonts.gstatic.com/s/sourcesans3/v20/naaF-D7rJzw73S4J3PG0aOevHKLVnNChKtoJ.woff2" crossorigin>
+  <link rel="preload" as="font" href="https://fonts.gstatic.com/s/lora/v30/0QIvMX1D_JOuGQBt0gvTJPa7877zwKbA7ZslR3o.woff2" crossorigin>
 </head>
 <body>
 <nav><div class="wrap"><b>E. A. Ntow</b><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><div class="nav-links" id="primary-nav"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html">Certificates</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></div></nav>
@@ -19,37 +23,37 @@
     <path d="M10 40 H180 L230 90 H380 L430 40 H550 M230 90 V230 H120 L70 280 H10 M380 90 V300 H550"/>
     <circle cx="180" cy="40" r="11"/><circle cx="230" cy="230" r="11"/><circle cx="380" cy="300" r="11"/>
   </svg>
-  <div class="hero-portrait-frame"><figure class="photo hero-photo"><img src="photo.jpg" alt="Portrait of Emmanuel Akyea Ntow" width="448" height="450" fetchpriority="high" onerror="this.parentNode.classList.add('empty');this.remove()"></figure></div>
-  <div class="hero-copy">
-    <p class="hero-eyebrow">Computer Engineering student · KNUST</p>
-    <h1>Emmanuel Akyea Ntow</h1>
-    <p class="lead">I build connected systems, from embedded devices to cloud software.</p>
-    <p class="hero-detail">My work focuses on embedded systems, IoT and Edge AI, connecting firmware with the services around it.</p>
-    <p class="hero-proof"><b>Recent work:</b> the <a href="projects.html#smart-ev">Emertxe Smart EV charging optimizer</a> and the StayHub backend.</p>
-    <div class="btns"><a class="btn main" href="projects.html">View projects</a><a class="btn alt" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" download="Emmanuel_Akyea_Ntow_Resume.pdf">Download resume</a></div>
-    <p class="hero-links"><a href="contact.html">Get in touch</a><span aria-hidden="true">·</span><a href="resume/Emmanuel_Akyea_Ntow_CV.pdf" download="Emmanuel_Akyea_Ntow_CV.pdf">Download full CV</a></p>
+  <div class="hero-portrait-frame" data-reveal="scale"><figure class="photo hero-photo"><picture><source srcset="photo.avif" type="image/avif"><source srcset="photo.webp" type="image/webp"><img src="photo.jpg" alt="Portrait of Emmanuel Akyea Ntow" width="448" height="450" fetchpriority="high" loading="eager" onerror="this.parentNode.classList.add('empty');this.remove()"></picture></figure></div>
+  <div class="hero-copy" data-reveal="slide-up">
+    <p class="hero-eyebrow" data-reveal="slide-up">Computer Engineering student · KNUST</p>
+    <h1 data-reveal="slide-up">Emmanuel Akyea Ntow</h1>
+    <p class="lead" data-reveal="slide-up">I build connected systems, from embedded devices to cloud software.</p>
+    <p class="hero-detail" data-reveal="slide-up">My work focuses on embedded systems, IoT and Edge AI, connecting firmware with the services around it.</p>
+    <p class="hero-proof" data-reveal="slide-up"><b>Recent work:</b> the <a href="projects.html#smart-ev">Emertxe Smart EV charging optimizer</a> and the StayHub backend.</p>
+    <div class="btns" data-reveal="slide-up"><a class="btn main" href="projects.html">View projects</a><a class="btn alt" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" download="Emmanuel_Akyea_Ntow_Resume.pdf">Download resume</a></div>
+    <p class="hero-links" data-reveal="slide-up"><a href="contact.html">Get in touch</a><span aria-hidden="true">·</span><a href="resume/Emmanuel_Akyea_Ntow_CV.pdf" download="Emmanuel_Akyea_Ntow_CV.pdf">Download full CV</a></p>
   </div>
-</div></header><main><section id="about" class="about"><div class="wrap">
-  <h2>About</h2>
-  <div class="about-copy">
-      <p>I enjoy working at the intersection of hardware and software, from microcontrollers to cloud-connected applications.</p>
-      <p>My technical focus centers on the Internet of Things (IoT), Edge AI and Cloud Computing (AWS and Docker). Building on a foundation in microcontrollers, operating systems and software engineering, I bridge the gap between local physical devices and scalable global digital infrastructure.</p>
-      <p>Through hands-on internships, such as developing an Edge AI-based smart EV charging station optimizer with Emertxe, and by building full-stack applications like the StayHub hotel management system, I turn complex technical challenges into robust real-world solutions. I hold certifications in Docker containerization, network hacking and cybersecurity fundamentals (Google Cybersecurity program).</p>
-      <h3 class="focus-h">Current focus</h3>
-      <ul class="focus">
-        <li><b>IoT and embedded systems:</b> designing and programming connected hardware with ESP32, Arduino and C/C++.</li>
-        <li><b>Cloud architecture and DevOps:</b> deploying scalable infrastructure with AWS (VPC, EC2) and containerization with Docker.</li>
-        <li><b>Systems programming and security:</b> building efficient backends in Python, Django and C/C++, and applying network security principles.</li>
-        <li><b>Technical operations:</b> structured workflow management, clear communication and problem-solving to keep teams aligned.</li>
+</div></header><main><section id="about" class="about"><div class="wrap" data-reveal-group>
+  <h2 data-reveal="slide-up">About</h2>
+  <div class="about-copy" data-reveal-group>
+      <p data-reveal="slide-up">I enjoy working at the intersection of hardware and software, from microcontrollers to cloud-connected applications.</p>
+      <p data-reveal="slide-up">My technical focus centers on the Internet of Things (IoT), Edge AI and Cloud Computing (AWS and Docker). Building on a foundation in microcontrollers, operating systems and software engineering, I bridge the gap between local physical devices and scalable global digital infrastructure.</p>
+      <p data-reveal="slide-up">Through hands-on internships, such as developing an Edge AI-based smart EV charging station optimizer with Emertxe, and by building full-stack applications like the StayHub hotel management system, I turn complex technical challenges into robust real-world solutions. I hold certifications in Docker containerization, network hacking and cybersecurity fundamentals (Google Cybersecurity program).</p>
+      <h3 class="focus-h" data-reveal="slide-up">Current focus</h3>
+      <ul class="focus" data-reveal-group>
+        <li data-reveal="slide-up"><b>IoT and embedded systems:</b> designing and programming connected hardware with ESP32, Arduino and C/C++.</li>
+        <li data-reveal="slide-up"><b>Cloud architecture and DevOps:</b> deploying scalable infrastructure with AWS (VPC, EC2) and containerization with Docker.</li>
+        <li data-reveal="slide-up"><b>Systems programming and security:</b> building efficient backends in Python, Django and C/C++, and applying network security principles.</li>
+        <li data-reveal="slide-up"><b>Technical operations:</b> structured workflow management, clear communication and problem-solving to keep teams aligned.</li>
       </ul>
-      <p>I have also led people: I was Deputy Head of Research for the Writers and Debaters' Society at Prempeh College, and General Overseer of my house. I am eager to collaborate on projects involving IoT innovation, cloud deployments or embedded systems engineering.</p>
+      <p data-reveal="slide-up">I have also led people: I was Deputy Head of Research for the Writers and Debaters' Society at Prempeh College, and General Overseer of my house. I am eager to collaborate on projects involving IoT innovation, cloud deployments or embedded systems engineering.</p>
   </div>
 </div></section>
-<section class="exploring" aria-labelledby="exploring-title"><div class="wrap">
-  <p class="project-eyebrow">In progress</p>
-  <h2 id="exploring-title">Currently exploring</h2>
-  <p>I'm working on Circuit Builder for Students, a hands-on web app for building simple circuits with Arduino, breadboards and motor drivers.</p>
-  <a href="projects.html#experiments">See the project in my portfolio <span aria-hidden="true">→</span></a>
+<section class="exploring" aria-labelledby="exploring-title"><div class="wrap" data-reveal-group>
+  <p class="project-eyebrow" data-reveal="slide-up">In progress</p>
+  <h2 id="exploring-title" data-reveal="slide-up">Currently exploring</h2>
+  <p data-reveal="slide-up">I'm working on Circuit Builder for Students, a hands-on web app for building simple circuits with Arduino, breadboards and motor drivers.</p>
+  <a href="projects.html#experiments" data-reveal="slide-up">See the project in my portfolio <span aria-hidden="true">→</span></a>
 </div></section>
 </main>
 <footer><div class="wrap">&copy; 2026 Emmanuel Akyea Ntow. KNUST.</div></footer>
