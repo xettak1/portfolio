@@ -7,26 +7,31 @@
 <meta name="description" content="Computer Engineering student at KNUST building embedded systems, Edge AI, IoT and cloud projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="nav.js" defer></script>
 </head>
 <body>
-<nav><div class="wrap"><b>E. A. Ntow</b><details class="mobile-menu"><summary><span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></summary><div class="nav-links"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html">Certificates</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></details></div></nav>
-<header class="hero"><div class="wrap">
+<nav><div class="wrap"><b>E. A. Ntow</b><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><div class="nav-links" id="primary-nav"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html">Certificates</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></div></nav>
+<header class="hero"><div class="wrap hero-layout">
   <svg class="trace" viewBox="0 0 560 360" aria-hidden="true">
     <path d="M10 40 H180 L230 90 H380 L430 40 H550 M230 90 V230 H120 L70 280 H10 M380 90 V300 H550"/>
     <circle cx="180" cy="40" r="11"/><circle cx="230" cy="230" r="11"/><circle cx="380" cy="300" r="11"/>
   </svg>
-  <h1>Emmanuel Akyea Ntow</h1>
-  <p class="lead">Fourth-year Computer Engineering student at KNUST, building embedded, Edge AI and cloud systems.</p>
-  <p class="roles">Cloud Computing, Cybersecurity, Virtual Assistant, Typing, Python Programming</p>
-  <div class="btns"><a class="btn main" href="projects.html">See my projects</a><a class="btn alt" href="contact.html">Get in touch</a></div>
+  <div class="hero-portrait-frame"><figure class="photo hero-photo"><img src="photo.jpg" alt="Portrait of Emmanuel Akyea Ntow" onerror="this.parentNode.classList.add('empty');this.remove()"></figure></div>
+  <div class="hero-copy">
+    <p class="hero-eyebrow">Computer Engineering student · KNUST</p>
+    <h1>Emmanuel Akyea Ntow</h1>
+    <p class="lead">I build connected systems, from embedded devices to cloud software.</p>
+    <p class="hero-detail">My work focuses on embedded systems, IoT and Edge AI, connecting firmware with the services around it.</p>
+    <p class="hero-proof"><b>Recent work:</b> an ESP32 EV charging optimizer and the StayHub backend.</p>
+    <div class="btns"><a class="btn main" href="projects.html">View projects</a><a class="btn alt" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" download="Emmanuel_Akyea_Ntow_Resume.pdf">Download resume</a></div>
+    <p class="hero-links"><a href="contact.html">Get in touch</a><span aria-hidden="true">·</span><a href="resume/Emmanuel_Akyea_Ntow_CV.pdf" download="Emmanuel_Akyea_Ntow_CV.pdf">Download full CV</a></p>
+  </div>
 </div></header><main><section id="about" class="about"><div class="wrap">
   <h2>About</h2>
-  <div class="about-grid">
-    <figure class="photo"><img src="photo.jpg" alt="Portrait of Emmanuel Akyea Ntow" onerror="this.parentNode.classList.add('empty');this.remove()"></figure>
-    <div>
-      <p>I am a 4th-year Computer Engineering student at Kwame Nkrumah University of Science and Technology (KNUST), advancing my expertise at the intersection of hardware logic, embedded systems and cloud architecture.</p>
+  <div class="about-copy">
+      <p>I enjoy working at the intersection of hardware and software, from microcontrollers to cloud-connected applications.</p>
       <p>My technical focus centers on the Internet of Things (IoT), Edge AI and Cloud Computing (AWS and Docker). Building on a foundation in microcontrollers, operating systems and software engineering, I bridge the gap between local physical devices and scalable global digital infrastructure.</p>
       <p>Through hands-on internships, such as developing an Edge AI-based smart EV charging station optimizer with Emertxe, and by building full-stack applications like the StayHub hotel management system, I turn complex technical challenges into robust real-world solutions. I hold certifications in Docker containerization, network hacking and cybersecurity fundamentals (Google Cybersecurity program).</p>
       <h3 class="focus-h">Current focus</h3>
@@ -37,7 +42,6 @@
         <li><b>Technical operations:</b> structured workflow management, clear communication and problem-solving to keep teams aligned.</li>
       </ul>
       <p>I have also led people: I was Deputy Head of Research for the Writers and Debaters' Society at Prempeh College, and General Overseer of my house. I am eager to collaborate on projects involving IoT innovation, cloud deployments or embedded systems engineering.</p>
-    </div>
   </div>
 </div></section></main>
 <footer><div class="wrap">&copy; 2026 Emmanuel Akyea Ntow. KNUST.</div></footer>
