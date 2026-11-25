@@ -68,10 +68,10 @@ h3{font:700 1.6rem/1.2 var(--head)}
 .exp li::before{content:"";position:absolute;left:-11px;top:.5rem;width:19px;height:19px;border-radius:50%;background:var(--board);border:4px solid var(--copper)}
 .exp .when{color:var(--copper);font-weight:600;font-size:1.05rem}
 .exp p{color:var(--silk-dim);margin-top:.3rem}
-.education-entry{display:grid;grid-template-columns:92px minmax(0,1fr);gap:1.25rem;align-items:start}
-.education-logo{display:grid;place-items:center;width:92px;height:92px;padding:.45rem;overflow:hidden;border-radius:8px;background:var(--silk)}
+.education-entry{display:grid;grid-template-columns:128px minmax(0,1fr);gap:1.5rem;align-items:start}
+.education-logo{display:grid;place-items:center;width:128px;height:128px;padding:.5rem;overflow:hidden;border:2px solid var(--copper);border-radius:50%;background:var(--silk)}
 .education-logo img{display:block;width:100%;height:100%;object-fit:contain}
-.logo-credit{margin:.5rem 0 0 7rem;color:var(--silk-dim);font-size:.72rem;line-height:1.4}
+.logo-credit{margin:.5rem 0 0 9.5rem;color:var(--silk-dim);font-size:.72rem;line-height:1.4}
 .logo-credit a{white-space:nowrap}
 .skills{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .skills h3{font-size:1.3rem;color:var(--copper);margin-bottom:.5rem}
@@ -370,9 +370,9 @@ nav .nav-links a:hover::after,nav .nav-links a[aria-current="page"]::after{trans
   h2{font-size:1.8rem;margin-bottom:1.25rem}
   h3{font-size:1.4rem}
   .exp li{padding-left:1.5rem}
-  .education-entry{grid-template-columns:68px minmax(0,1fr);gap:.8rem}
-  .education-logo{width:68px;height:68px;padding:.3rem}
-  .logo-credit{margin-left:5rem;font-size:.68rem}
+  .education-entry{grid-template-columns:minmax(0,1fr);gap:.8rem}
+  .education-logo{width:96px;height:96px;padding:.4rem;justify-self:center}
+  .logo-credit{margin-left:0;font-size:.72rem}
   .contact-list li{grid-template-columns:1.5rem 5.5rem minmax(0,1fr);gap:.65rem;align-items:center;padding:.75rem 0}
   .contact-list span{min-width:0}
   .contact-list a{font-size:1rem;overflow-wrap:anywhere}
