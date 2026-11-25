@@ -69,3 +69,19 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .gallery figcaption small{display:block;color:var(--silk-dim);font-size:1rem}
 .gallery figcaption a{font-size:1rem;margin-right:1rem}
 .more{margin-top:2rem}
+.roles{margin-top:1.25rem;color:var(--copper);font-weight:600;font-size:1.15rem;max-width:40ch}
+.about-grid{display:grid;gap:2.5rem;grid-template-columns:minmax(220px,300px) 1fr;align-items:start}
+.about-grid p{max-width:64ch;margin-bottom:1rem}
+.photo{border:4px solid var(--copper);border-radius:8px;overflow:hidden;background:var(--board-deep);aspect-ratio:4/5;position:sticky;top:5rem}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo.empty{display:flex;align-items:center;justify-content:center}
+.photo.empty::after{content:"EAN";font:800 4rem var(--head);color:var(--copper)}
+.focus-h{font-size:1.4rem;margin:1.5rem 0 .6rem;color:var(--copper)}
+.focus{padding-left:1.3rem;margin-bottom:1.25rem}
+.focus li{margin-bottom:.6rem;max-width:64ch}
+.contact-list{list-style:none;padding:0;max-width:640px}
+.contact-list li{display:flex;gap:1.5rem;align-items:baseline;padding:.9rem 0;border-top:1px solid var(--mask)}
+.contact-list li:last-child{border-bottom:1px solid var(--mask)}
+.contact-list span{min-width:6.5rem;color:var(--silk-dim)}
+.contact-list a{font-weight:600;font-size:1.25rem;word-break:break-word}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr}.photo{position:static;max-width:280px}}
