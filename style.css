@@ -100,7 +100,7 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .vids figcaption a{margin-left:.5rem}
 .project-post{margin-top:1.25rem;padding:1rem;background:var(--board);border-radius:6px}
 .project-post h4{font:600 1rem var(--body);color:var(--copper);margin-bottom:.75rem}
-.project-post iframe{display:block;width:100%;max-width:504px;height:399px;border:0;background:#fff;border-radius:6px}
+.project-post video{display:block;width:100%;max-width:504px;aspect-ratio:16/9;background:#000;border-radius:6px}
 .project-post>a{display:inline-block;margin-top:.75rem}
 .proj ul{margin:.6rem 0 0 1.2rem;color:var(--silk-dim)}
 .proj li{margin-bottom:.3rem}
