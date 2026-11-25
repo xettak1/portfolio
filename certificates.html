@@ -10,33 +10,74 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="nav.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="certificates.js" defer></script>
 </head>
 <body>
 <nav><div class="wrap"><b>E. A. Ntow</b><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><div class="nav-links" id="primary-nav"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html" aria-current="page">Certificates</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></div></nav>
 <main><div class="wrap">
   <header class="gal-head"><h1>Certificates</h1><p>Awards, an internship and courses I have completed. Where the issuer offers it, each card links to online verification.</p></header>
-  <div class="gallery">
-    <figure><a href="certs/nasa-space-apps.jpg"><img src="certs/nasa-space-apps.jpg" alt="Certificate: Galactic Problem Solver" loading="lazy"></a>
-      <figcaption>Galactic Problem Solver<small>2026 NASA Space Apps Challenge, 14–15 Nov 2026</small><a href="certs/nasa-space-apps.jpg">Open full size</a></figcaption></figure>
-    <figure><a href="certs/emertxe-internship.jpg"><img src="certs/emertxe-internship.jpg" alt="Certificate: Certificate of Internship in IoT" loading="lazy"></a>
-      <figcaption>Certificate of Internship in IoT<small>Emertxe, 10 Aug – 16 Sep 2026. Certificate ID EI26_017</small><a href="certs/emertxe-internship.jpg">Open full size</a></figcaption></figure>
-    <figure><a href="certs/google-linux-sql.jpg"><img src="certs/google-linux-sql.jpg" alt="Certificate: Tools of the Trade: Linux and SQL" loading="lazy"></a>
-      <figcaption>Tools of the Trade: Linux and SQL<small>Google, on Coursera, 9 Nov 2026</small><a href="certs/google-linux-sql.jpg">Open full size</a><a href="https://coursera.org/verify/IDGVN018WR6B">Verify online</a></figcaption></figure>
-    <figure><a href="certs/google-networks-security.jpg"><img src="certs/google-networks-security.jpg" alt="Certificate: Connect and Protect: Networks and Network Security" loading="lazy"></a>
-      <figcaption>Connect and Protect: Networks and Network Security<small>Google, on Coursera, 31 Oct 2026</small><a href="certs/google-networks-security.jpg">Open full size</a><a href="https://coursera.org/verify/9RFCAIZV77H0">Verify online</a></figcaption></figure>
-    <figure><a href="certs/google-security-risks.jpg"><img src="certs/google-security-risks.jpg" alt="Certificate: Play It Safe: Manage Security Risks" loading="lazy"></a>
-      <figcaption>Play It Safe: Manage Security Risks<small>Google, on Coursera, 26 Jun 2026</small><a href="certs/google-security-risks.jpg">Open full size</a><a href="https://coursera.org/verify/M7WTB9G0WFV1">Verify online</a></figcaption></figure>
-    <figure><a href="certs/google-cybersecurity-foundations.jpg"><img src="certs/google-cybersecurity-foundations.jpg" alt="Certificate: Foundations of Cybersecurity" loading="lazy"></a>
-      <figcaption>Foundations of Cybersecurity<small>Google, on Coursera, 8 Jun 2026</small><a href="certs/google-cybersecurity-foundations.jpg">Open full size</a><a href="https://coursera.org/verify/TDIT7NKHJ9OF">Verify online</a></figcaption></figure>
-    <figure><a href="certs/udemy-docker.jpg"><img src="certs/udemy-docker.jpg" alt="Certificate: Docker for Beginners: a Hands-On Practice Course" loading="lazy"></a>
-      <figcaption>Docker for Beginners: a Hands-On Practice Course<small>Udemy, 24 May 2026, 12.5 hours</small><a href="certs/udemy-docker.jpg">Open full size</a><a href="https://ude.my/UC-8202ab71-4e6e-45f2-b5ca-8c615dd152a8">Verify online</a></figcaption></figure>
-    <figure><a href="certs/udemy-network-hacking.jpg"><img src="certs/udemy-network-hacking.jpg" alt="Certificate: Complete Network Hacking Course 2025: Beginner to Advanced" loading="lazy"></a>
-      <figcaption>Complete Network Hacking Course 2025: Beginner to Advanced<small>Udemy, 15 Oct 2025, 5 hours</small><a href="certs/udemy-network-hacking.jpg">Open full size</a><a href="https://ude.my/UC-229205e3-2a24-480d-ab18-d4555ff91593">Verify online</a></figcaption></figure>
-    <figure><a href="certs/cisco-networking-basics.jpg"><img src="certs/cisco-networking-basics.jpg" alt="Certificate: Networking Basics" loading="lazy"></a>
-      <figcaption>Networking Basics<small>Cisco Networking Academy, 25 Oct 2025</small><a href="certs/cisco-networking-basics.jpg">Open full size</a></figcaption></figure>
-    <figure><a href="certs/cisco-packet-tracer.jpg"><img src="certs/cisco-packet-tracer.jpg" alt="Certificate: Exploring Networking with Cisco Packet Tracer" loading="lazy"></a>
-      <figcaption>Exploring Networking with Cisco Packet Tracer<small>Cisco Networking Academy, 8 Oct 2025</small><a href="certs/cisco-packet-tracer.jpg">Open full size</a></figcaption></figure>
+  <div class="certificate-filters" data-certificate-filters role="group" aria-label="Filter certificates by topic" hidden>
+    <button type="button" data-certificate-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-certificate-filter="awards" aria-pressed="false">Awards</button>
+    <button type="button" data-certificate-filter="internship" aria-pressed="false">Internship</button>
+    <button type="button" data-certificate-filter="iot" aria-pressed="false">IoT &amp; Embedded</button>
+    <button type="button" data-certificate-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+    <button type="button" data-certificate-filter="systems" aria-pressed="false">Systems &amp; Data</button>
+    <button type="button" data-certificate-filter="networking" aria-pressed="false">Networking</button>
+    <button type="button" data-certificate-filter="security" aria-pressed="false">Security</button>
   </div>
+  <p class="certificate-status" data-certificate-status aria-live="polite" hidden></p>
+  <div class="gallery" id="certificate-gallery">
+    <figure data-certificate-categories="awards">
+      <a class="certificate-image-link" href="certs/nasa-space-apps.jpg" aria-label="Preview certificate: Galactic Problem Solver"><img src="certs/nasa-space-apps.jpg" alt="Certificate: Galactic Problem Solver" width="1400" height="1082" loading="eager" fetchpriority="high"></a>
+      <figcaption><h2 class="certificate-title">Galactic Problem Solver</h2><small>2026 NASA Space Apps Challenge, 14–15 Nov 2026</small><span class="certificate-tags"><span>Awards</span></span><a href="certs/nasa-space-apps.jpg">Open full size</a></figcaption>
+    </figure>
+    <figure data-certificate-categories="internship iot">
+      <a class="certificate-image-link" href="certs/emertxe-internship.jpg" aria-label="Preview certificate: Certificate of Internship in IoT"><img src="certs/emertxe-internship.jpg" alt="Certificate: Certificate of Internship in IoT" width="1400" height="990" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Certificate of Internship in IoT</h2><small>Emertxe, 10 Aug – 16 Sep 2026. Certificate ID EI26_017</small><span class="certificate-tags"><span>Internship</span><span>IoT &amp; Embedded</span></span><a href="certs/emertxe-internship.jpg">Open full size</a></figcaption>
+    </figure>
+    <figure data-certificate-categories="systems">
+      <a class="certificate-image-link" href="certs/google-linux-sql.jpg" aria-label="Preview certificate: Tools of the Trade: Linux and SQL"><img src="certs/google-linux-sql.jpg" alt="Certificate: Tools of the Trade: Linux and SQL" width="1400" height="1082" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Tools of the Trade: Linux and SQL</h2><small>Google, on Coursera, 9 Nov 2026</small><span class="certificate-tags"><span>Systems &amp; Data</span></span><a href="certs/google-linux-sql.jpg">Open full size</a><a href="https://coursera.org/verify/IDGVN018WR6B" target="_blank" rel="noopener noreferrer">Verify online <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <figure data-certificate-categories="networking security">
+      <a class="certificate-image-link" href="certs/google-networks-security.jpg" aria-label="Preview certificate: Connect and Protect: Networks and Network Security"><img src="certs/google-networks-security.jpg" alt="Certificate: Connect and Protect: Networks and Network Security" width="1400" height="1082" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Connect and Protect: Networks and Network Security</h2><small>Google, on Coursera, 31 Oct 2026</small><span class="certificate-tags"><span>Networking</span><span>Security</span></span><a href="certs/google-networks-security.jpg">Open full size</a><a href="https://coursera.org/verify/9RFCAIZV77H0" target="_blank" rel="noopener noreferrer">Verify online <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <figure data-certificate-categories="security">
+      <a class="certificate-image-link" href="certs/google-security-risks.jpg" aria-label="Preview certificate: Play It Safe: Manage Security Risks"><img src="certs/google-security-risks.jpg" alt="Certificate: Play It Safe: Manage Security Risks" width="1400" height="1082" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Play It Safe: Manage Security Risks</h2><small>Google, on Coursera, 26 Jun 2026</small><span class="certificate-tags"><span>Security</span></span><a href="certs/google-security-risks.jpg">Open full size</a><a href="https://coursera.org/verify/M7WTB9G0WFV1" target="_blank" rel="noopener noreferrer">Verify online <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <figure data-certificate-categories="security">
+      <a class="certificate-image-link" href="certs/google-cybersecurity-foundations.jpg" aria-label="Preview certificate: Foundations of Cybersecurity"><img src="certs/google-cybersecurity-foundations.jpg" alt="Certificate: Foundations of Cybersecurity" width="1400" height="1082" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Foundations of Cybersecurity</h2><small>Google, on Coursera, 8 Jun 2026</small><span class="certificate-tags"><span>Security</span></span><a href="certs/google-cybersecurity-foundations.jpg">Open full size</a><a href="https://coursera.org/verify/TDIT7NKHJ9OF" target="_blank" rel="noopener noreferrer">Verify online <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <figure data-certificate-categories="cloud">
+      <a class="certificate-image-link" href="certs/udemy-docker.jpg" aria-label="Preview certificate: Docker for Beginners: a Hands-On Practice Course"><img src="certs/udemy-docker.jpg" alt="Certificate: Docker for Beginners: a Hands-On Practice Course" width="1400" height="1042" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Docker for Beginners: a Hands-On Practice Course</h2><small>Udemy, 24 May 2026, 12.5 hours</small><span class="certificate-tags"><span>Cloud &amp; DevOps</span></span><a href="certs/udemy-docker.jpg">Open full size</a><a href="https://ude.my/UC-8202ab71-4e6e-45f2-b5ca-8c615dd152a8" target="_blank" rel="noopener noreferrer">Verify online <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <figure data-certificate-categories="networking security">
+      <a class="certificate-image-link" href="certs/udemy-network-hacking.jpg" aria-label="Preview certificate: Complete Network Hacking Course 2025: Beginner to Advanced"><img src="certs/udemy-network-hacking.jpg" alt="Certificate: Complete Network Hacking Course 2025: Beginner to Advanced" width="1400" height="1042" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Complete Network Hacking Course 2025: Beginner to Advanced</h2><small>Udemy, 15 Oct 2025, 5 hours</small><span class="certificate-tags"><span>Networking</span><span>Security</span></span><a href="certs/udemy-network-hacking.jpg">Open full size</a><a href="https://ude.my/UC-229205e3-2a24-480d-ab18-d4555ff91593" target="_blank" rel="noopener noreferrer">Verify online <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <figure data-certificate-categories="networking">
+      <a class="certificate-image-link" href="certs/cisco-networking-basics.jpg" aria-label="Preview certificate: Networking Basics"><img src="certs/cisco-networking-basics.jpg" alt="Certificate: Networking Basics" width="1400" height="949" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Networking Basics</h2><small>Cisco Networking Academy, 25 Oct 2025</small><span class="certificate-tags"><span>Networking</span></span><a href="certs/cisco-networking-basics.jpg">Open full size</a></figcaption>
+    </figure>
+    <figure data-certificate-categories="networking">
+      <a class="certificate-image-link" href="certs/cisco-packet-tracer.jpg" aria-label="Preview certificate: Exploring Networking with Cisco Packet Tracer"><img src="certs/cisco-packet-tracer.jpg" alt="Certificate: Exploring Networking with Cisco Packet Tracer" width="1400" height="949" loading="lazy"></a>
+      <figcaption><h2 class="certificate-title">Exploring Networking with Cisco Packet Tracer</h2><small>Cisco Networking Academy, 8 Oct 2025</small><span class="certificate-tags"><span>Networking</span></span><a href="certs/cisco-packet-tracer.jpg">Open full size</a></figcaption>
+    </figure>
+  </div>
+  <dialog class="certificate-dialog" aria-labelledby="certificate-dialog-title" aria-describedby="certificate-dialog-description">
+    <div class="certificate-dialog-content">
+      <button class="certificate-dialog-close" type="button" data-close-preview>Close preview</button>
+      <h2 id="certificate-dialog-title"></h2>
+      <p id="certificate-dialog-description"></p>
+      <img data-preview-image alt="" width="1400" height="1082">
+    </div>
+  </dialog>
 </div></main>
 <footer><div class="wrap">&copy; 2026 Emmanuel Akyea Ntow. <a href="index.html">Back to home</a></div></footer>
 </body>
