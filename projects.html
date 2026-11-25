@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Emmanuel Akyea Ntow</title>
+<meta name="description" content="Computer Engineering student at KNUST building embedded systems, Edge AI, IoT and cloud projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><b>E. A. Ntow</b><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html">Certificates</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+<main><section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="proj"><h3>Edge AI Smart EV Charging Station Optimizer</h3>
+      <p>Integrates ESP32 microcontrollers with local optimization algorithms and C++ firmware modules for edge AI, telemetry, networking and RPC. Built during my Emertxe IoT internship.</p>
+      <div class="tags"><span>ESP32</span><span>C++</span><span>Edge AI</span><span>IoT</span></div></article>
+    <article class="proj"><h3>StayHub Hotel Management System</h3>
+      <p>Backend developer in a team of 10. I designed and migrated 17 application models in a 24-table schema, built the REST APIs, wrote the API docs for the frontend team, and added email 2FA, SMS verification and booking notifications.</p>
+      <div class="tags"><span>Django</span><span>DRF</span><span>PostgreSQL</span></div></article>
+    <article class="proj"><h3>School Management System</h3>
+      <p>A school management system built for the Data Structures and Algorithms course at KNUST. Watch the demo below.</p>
+      <div class="vids">
+        <figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/N64Ft7YxcvI" title="School management system: DSA course in KNUST" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>School management system: DSA course in KNUST <a href="https://youtu.be/N64Ft7YxcvI">Watch on YouTube</a></figcaption></figure>
+      </div>
+      <div class="tags"><span>Data structures</span><span>Course project</span></div></article>
+    <article class="proj"><h3>Address Book Application</h3>
+      <p>A console-based address book in C++, built during my C/C++ Programming Internship at SaiKet Systems. It uses object-oriented design with two classes, <code>contact</code> and <code>addressBook</code>, behind a menu-driven interface.</p>
+      <ul>
+        <li>Add contacts with name, phone number and email</li>
+        <li>Display all contacts, or search by exact or partial name</li>
+        <li>Remove contacts and reorder the list automatically</li>
+        <li>Input validation with graceful error handling</li>
+      </ul>
+      <p>Each contact is heap-allocated with a destructor to prevent memory leaks. The address book holds up to 100 contact pointers, and searches use <code>strcmp</code> for exact matches and <code>strstr</code> for partial ones.</p>
+      <div class="tags"><span>C++</span><span>OOP</span><span>SaiKet Systems</span></div>
+      <div class="project-post"><h4>LinkedIn demo</h4>
+        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463392461315481600?compact=1" height="399" width="504" loading="lazy" frameborder="0" allowfullscreen title="LinkedIn post: Address Book Application demo"></iframe>
+        <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7463392461315481600/">View post on LinkedIn</a>
+      </div></article>
+    <article class="proj"><h3>To-Do List Application</h3>
+      <p>A console-based to-do list in C++, built during my C/C++ Programming Internship at SaiKet Systems. It uses object-oriented design with two classes, <code>Task</code> and <code>ToDoList</code>, behind a menu-driven interface.</p>
+      <ul>
+        <li>Add tasks with custom descriptions</li>
+        <li>Display all tasks with their status, Pending or Completed</li>
+        <li>Mark any task as complete</li>
+        <li>Remove tasks and reorder the list automatically</li>
+        <li>Input validation with graceful error handling</li>
+      </ul>
+      <p>Each task is heap-allocated with <code>new</code> and a destructor that prevents memory leaks. <code>ToDoList</code> manages up to 100 <code>Task*</code> pointers, with private data members and public interfaces on both classes. Console input uses <code>strcpy</code>, <code>getline</code> and <code>cin.ignore</code>.</p>
+      <div class="tags"><span>C++</span><span>OOP</span><span>Dynamic memory</span><span>SaiKet Systems</span></div>
+      <div class="project-post"><h4>LinkedIn demo</h4>
+        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463389554968834049?compact=1" height="399" width="504" loading="lazy" frameborder="0" allowfullscreen title="LinkedIn post: To-Do List Application demo"></iframe>
+        <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7463389554968834049/">View post on LinkedIn</a>
+      </div></article>
+    <article class="proj"><h3>Inventory Management System</h3>
+      <p>A functional inventory management system, built from scratch in C++ as the main task of my C/C++ Programming Internship at SaiKet Systems. It focuses on clean object-oriented design, dynamic memory management and a smooth console experience.</p>
+      <div class="tags"><span>C++</span><span>OOP</span><span>Dynamic memory</span><span>SaiKet Systems</span></div>
+      <div class="project-post"><h4>LinkedIn demo</h4>
+        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7462505095369252864?compact=1" height="399" width="504" loading="lazy" frameborder="0" allowfullscreen title="LinkedIn post: Inventory Management System demo"></iframe>
+        <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7462505095369252864/">View post on LinkedIn</a>
+      </div></article>
+    <article class="proj"><h3>Two-Player Tic-Tac-Toe</h3>
+      <p>A console Tic-Tac-Toe game in C++, built during my C/C++ Programming Internship at SaiKet Systems. Player 1 is X and Player 2 is O, taking turns on a 3x3 board until someone wins or the board fills up.</p>
+      <ul>
+        <li>Number-based board with positions 1 to 9</li>
+        <li>Win detection across all rows, columns and both diagonals, plus draw detection</li>
+        <li>Automatic player switching after each valid move</li>
+        <li>Input validation for non-numeric and out-of-range entries, and for occupied cells</li>
+      </ul>
+      <p>The board is a 3x3 integer array (0 empty, 1 for X, 2 for O). The logic is split into <code>displayBoard()</code>, <code>checkWin()</code> and <code>isBoardFull()</code>, and a player's choice maps to a row and column with <code>(choice-1)/3</code> and <code>(choice-1)%3</code>.</p>
+      <div class="tags"><span>C++</span><span>Game logic</span><span>SaiKet Systems</span></div>
+      <div class="project-post"><h4>LinkedIn demo</h4>
+        <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463391444213522432?compact=1" height="399" width="504" loading="lazy" frameborder="0" allowfullscreen title="LinkedIn post: Two-Player Tic-Tac-Toe demo"></iframe>
+        <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7463391444213522432/">View post on LinkedIn</a>
+      </div></article>
+    <article class="proj"><h3>ESP32 Gas Leak Detection and Alert System</h3>
+      <p>An ESP32 reads MQ-2 gas sensors and shows levels on an I2C LCD. A Telegram bot alerts operators when gas passes a hazardous threshold.</p>
+      <div class="tags"><span>Embedded C</span><span>IoT</span><span>Telegram bot</span></div></article>
+    <article class="proj"><h3>Adaptive Quiz Engine, Rohde &amp; Schwarz Hackathon</h3>
+      <p>At the 48-hour Adapt hackathon at KNUST, I built the Docker infrastructure and a Gemini-powered adaptive quiz engine with three question-variant modes and server-side answer caching.</p>
+      <div class="tags"><span>Docker</span><span>Gemini API</span><span>Hackathon</span></div></article>
+    <article class="proj"><h3>Circuit Builder for Students</h3>
+      <p>A web app in the spirit of Wokwi and Tinkercad that helps students build simple circuits with Arduino, breadboards and motor drivers.</p>
+      <div class="tags"><span>Web app</span><span>Education</span><span>In progress</span></div></article>
+    <article class="proj"><h3>Staff to Tonic Sol-fa Converter</h3>
+      <p>A program that reads music in staff notation and writes it out in tonic sol-fa.</p>
+      <div class="tags"><span>Music</span><span>Personal project</span></div></article>
+  </div>
+</div></section></main>
+<footer><div class="wrap">&copy; 2026 Emmanuel Akyea Ntow. KNUST.</div></footer>
+</body>
+</html>

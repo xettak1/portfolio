@@ -15,6 +15,7 @@ nav .wrap{display:flex;gap:1.75rem;flex-wrap:wrap;padding-top:.9rem;padding-bott
 nav b{font:800 1.3rem var(--head);margin-right:auto}
 nav a{color:var(--silk);text-decoration:none;font-weight:500;font-size:1.1rem}
 nav a:hover{color:var(--copper)}
+nav a[aria-current="page"]{color:var(--copper)}
 .hero{padding:5rem 0 4rem;position:relative;overflow:hidden}
 .hero h1{font:800 clamp(3rem,9vw,6.5rem)/.98 var(--head);letter-spacing:-.03em;max-width:12ch}
 .hero p.lead{font-size:1.5rem;max-width:34ch;margin-top:1.75rem;color:var(--silk-dim)}
@@ -97,8 +98,10 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vids figcaption{margin-top:.5rem;font-size:1.05rem;color:var(--silk-dim)}
 .vids figcaption a{margin-left:.5rem}
-.li-posts{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.25rem}
-.li-posts iframe{width:100%;max-width:504px;height:399px;border:0;background:#fff;border-radius:6px}
+.project-post{margin-top:1.25rem;padding:1rem;background:var(--board);border-radius:6px}
+.project-post h4{font:600 1rem var(--body);color:var(--copper);margin-bottom:.75rem}
+.project-post iframe{display:block;width:100%;max-width:504px;height:399px;border:0;background:#fff;border-radius:6px}
+.project-post>a{display:inline-block;margin-top:.75rem}
 .proj ul{margin:.6rem 0 0 1.2rem;color:var(--silk-dim)}
 .proj li{margin-bottom:.3rem}
 .proj code{background:var(--mask);padding:.05rem .4rem;border-radius:4px;font-size:.95em;color:var(--silk)}
