@@ -17,16 +17,17 @@ if (!motionPreference.matches && "IntersectionObserver" in window) {
     ".vids > figure",
     "footer .wrap",
   ];
-  const revealTargets = new Set(
-    revealSelectors.flatMap((selector) => Array.from(document.querySelectorAll(selector))),
-  );
+  const revealTargets = new Set([
+    ...revealSelectors.flatMap((selector) => Array.from(document.querySelectorAll(selector))),
+    ...document.querySelectorAll("[data-reveal], [data-reveal-group]"),
+  ]);
   const siblingIndexes = new Map();
 
   revealTargets.forEach((element) => {
     const parent = element.parentElement;
     const siblingIndex = siblingIndexes.get(parent) ?? 0;
     siblingIndexes.set(parent, siblingIndex + 1);
-    element.dataset.reveal = "";
+    if (!element.hasAttribute("data-reveal")) element.dataset.reveal = "";
     element.style.setProperty("--reveal-delay", `${Math.min(siblingIndex, 4) * 70}ms`);
   });
 
