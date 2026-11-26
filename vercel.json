@@ -1,4 +1,7 @@
 {
+  "installCommand": "echo No dependencies required",
+  "buildCommand": "echo Static files do not require a build",
+  "outputDirectory": ".",
   "cleanUrls": true,
   "headers": [
     {
