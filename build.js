@@ -39,6 +39,7 @@ async function optimizeImages() {
     // Determine quality based on image type
     const isCertificate = file.startsWith('certs/');
     const isThumbnail = file.startsWith('assets/') && file.includes('demo');
+    const skipThumbnailAvif = isThumbnail && process.platform === 'win32';
     const isLogo = file.includes('logo') || file.includes('emblem') || file.includes('crest');
     const isPhoto = file === 'photo.jpg';
 
@@ -77,8 +78,8 @@ async function optimizeImages() {
       .toFile(join(distDir, `${name}.webp`));
 
     // AVIF (best compression, slower decode)
-    // Skip AVIF for thumbnails to avoid write issues on Windows
-    if (!isThumbnail) {
+    // Skip thumbnail AVIF on Windows to avoid write issues there.
+    if (!skipThumbnailAvif) {
       await image
         .avif({ quality: avifQuality, effort: 9 })
         .toFile(join(distDir, `${name}.avif`));
@@ -87,9 +88,11 @@ async function optimizeImages() {
     const origSize = (await import('fs')).statSync(srcPath).size;
     const jpgSize = (await import('fs')).statSync(join(distDir, `${name}.jpg`)).size;
     const webpSize = (await import('fs')).statSync(join(distDir, `${name}.webp`)).size;
-    const avifSize = (await import('fs')).statSync(join(distDir, `${name}.avif`)).size;
+    const avifSize = skipThumbnailAvif
+      ? null
+      : (await import('fs')).statSync(join(distDir, `${name}.avif`)).size;
 
-    console.log(`  ${file}: ${(origSize/1024).toFixed(1)}KB → JPG:${(jpgSize/1024).toFixed(1)}KB WebP:${(webpSize/1024).toFixed(1)}KB AVIF:${isThumbnail ? 'skipped' : `${(avifSize/1024).toFixed(1)}KB`} (savings: ${((1-webpSize/origSize)*100).toFixed(0)}%)`);
+    console.log(`  ${file}: ${(origSize/1024).toFixed(1)}KB → JPG:${(jpgSize/1024).toFixed(1)}KB WebP:${(webpSize/1024).toFixed(1)}KB AVIF:${skipThumbnailAvif ? 'skipped' : `${(avifSize/1024).toFixed(1)}KB`} (savings: ${((1-webpSize/origSize)*100).toFixed(0)}%)`);
   }
 }
 
