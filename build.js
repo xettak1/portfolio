@@ -22,7 +22,7 @@ async function optimizeImages() {
 
   const imageFiles = await glob('**/*.{jpg,jpeg,png}', { cwd: SRC, ignore: ['dist/**', 'node_modules/**', '.git/**'] });
 
-  // Pre-create all needed directories to avoid race conditions in Promise.all
+  // Pre-create all needed directories to avoid race conditions
   const dirs = new Set(imageFiles.map(f => join(DIST, dirname(f))));
   for (const dir of dirs) {
     mkdirSync(dir, { recursive: true });
@@ -32,6 +32,9 @@ async function optimizeImages() {
     const srcPath = join(SRC, file);
     const distDir = join(DIST, dirname(file));
     const name = basename(file, extname(file));
+
+    // Ensure output directory exists (defense against race conditions on Windows)
+    mkdirSync(distDir, { recursive: true });
 
     const image = sharp(srcPath);
     const metadata = await image.metadata();
@@ -48,7 +51,6 @@ async function optimizeImages() {
     let avifQuality = 55;
 
     if (isCertificate) {
-      // Certificates are screenshots of text - use higher quality, lossless WebP
       jpegQuality = 85;
       webpQuality = 90;
       avifQuality = 65;
@@ -57,7 +59,6 @@ async function optimizeImages() {
       webpQuality = 75;
       avifQuality = 50;
     } else if (isLogo) {
-      // Logos - use lossless for PNG, high quality for others
       jpegQuality = 90;
       webpQuality = 95;
       avifQuality = 70;
