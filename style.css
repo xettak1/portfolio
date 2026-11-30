@@ -197,6 +197,7 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .featured-card{display:grid;grid-template-rows:220px 1fr;min-height:550px}
 .featured-art{position:relative;overflow:hidden;display:grid;place-items:center}
 .featured-art>span{position:absolute;top:1.1rem;left:1.2rem;font-size:.8rem;letter-spacing:.12em;color:rgba(244,242,232,.55)}
+.featured-video iframe{display:block;width:100%;height:100%;border:0;background:#111}
 .energy-art{background:radial-gradient(circle at 50% 48%,#36765b 0,#174d39 37%,#103a2c 72%)}
 .energy-art>b{position:relative;z-index:1;font:700 clamp(4rem,8vw,7rem)/1 var(--head);letter-spacing:-.08em;color:var(--silk)}
 .energy-art>b span{font-size:.45em;color:var(--copper);vertical-align:top}
