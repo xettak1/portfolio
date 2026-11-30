@@ -1,0 +1,271 @@
+{
+  "version": 2,
+  "entries": {
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\skills.html": {
+      "srcHash": "8c5d07b32ae0683889d543b28b40e8cff314da52",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\skills.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\skills.html": 2430
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\projects.html": {
+      "srcHash": "7fb58373e80efe6e6f6c7e16119705009d5f0030",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\projects.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\projects.html": 18277
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\index.html": {
+      "srcHash": "7bbaa4e654dbcbbb5b54d616d3cfb573ba62c65a",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\index.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\index.html": 6986
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\experience.html": {
+      "srcHash": "b520d50058c68e38d2c5014e3ec251afd7fc108a",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\experience.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\experience.html": 4107
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\education.html": {
+      "srcHash": "32b06a286ef17de22096b7410d33281562ee6f45",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\education.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\education.html": 3357
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\contact.html": {
+      "srcHash": "38c052f9a945615bd18b9f2040b3959f60ea9841",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\contact.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\contact.html": 3222
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certificates.html": {
+      "srcHash": "bdd4c809b3b6b87dcce8068f4edaf1029a65d7c4",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.html": 12626
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\nav.js": {
+      "srcHash": "39bfd4493a0fd2c38a7efc6ac5ee29db8ae88ce7",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\nav.js",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\nav.js": 729
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\motion.js": {
+      "srcHash": "5c56e02b5d30002b76845283c97afbd5d6641b25",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\motion.js",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\motion.js": 3916
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certificates.js": {
+      "srcHash": "b442a5d8739e9d880cee3042824ad862b1cd347e",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.js",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.js": 1978
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\style.css": {
+      "srcHash": "d70542159e068e8fcf5d640156ba950a3a4fc073",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\style.css",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\style.css": 34057
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\vercel.json": {
+      "srcHash": "7730aca5b791287a4fce7befe0775575ee96699f",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\vercel.json",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\vercel.json": 1005
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf": {
+      "srcHash": "6bc05a66ea32ee48a229930e97da0471ca03cec4",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf": 46174
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_CV.pdf": {
+      "srcHash": "519fe34133b3971fec47d17a9b464e54422ee288",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_CV.pdf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_CV.pdf": 54816
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\photo.jpg": {
+      "srcHash": "28a1a80aa885e702a7954242d665e91f8fb35cf3",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\photo.jpg": 18867,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\photo.webp": 10822,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\photo.avif": 7599
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\udemy-network-hacking.jpg": {
+      "srcHash": "92f35c108e7e7d35aefa1194058f3c3f21fd4f0d",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\udemy-network-hacking.jpg": 61299,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\udemy-network-hacking.webp": 37508,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\udemy-network-hacking.avif": 26377
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\udemy-docker.jpg": {
+      "srcHash": "870f81208d8f522d0b96f731e0ab829bffdeddaf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\udemy-docker.jpg": 60148,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\udemy-docker.webp": 37800,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\udemy-docker.avif": 25281
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\nasa-space-apps.jpg": {
+      "srcHash": "a024668053db7bbbb6ccc2bcb2b61c597ae09c94",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\nasa-space-apps.jpg": 110967,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\nasa-space-apps.webp": 71598,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\nasa-space-apps.avif": 57362
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\google-security-risks.jpg": {
+      "srcHash": "182ab28f62bfaf9fe569592d76bb813e01fe368b",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-security-risks.jpg": 112088,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-security-risks.webp": 57720,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-security-risks.avif": 44223
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\google-networks-security.jpg": {
+      "srcHash": "b6c0881fa9852a027f85ad9d26ec41ceb7cd9bb6",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-networks-security.jpg": 113182,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-networks-security.webp": 58974,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-networks-security.avif": 45223
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\google-linux-sql.jpg": {
+      "srcHash": "1518db34f81d3b983f0d2286d76897781a7d9ded",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-linux-sql.jpg": 111910,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-linux-sql.webp": 57556,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-linux-sql.avif": 44005
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\google-cybersecurity-foundations.jpg": {
+      "srcHash": "3f4323e1969747eb5509431fdd0660ed0cfed723",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-cybersecurity-foundations.jpg": 111502,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-cybersecurity-foundations.webp": 57108,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\google-cybersecurity-foundations.avif": 43944
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\emertxe-internship.jpg": {
+      "srcHash": "098fba5baeccf6524bf06fddeb35ab56a9a342c1",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\emertxe-internship.jpg": 119628,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\emertxe-internship.webp": 71424,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\emertxe-internship.avif": 47428
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\cisco-packet-tracer.jpg": {
+      "srcHash": "0452a3eaf466eed107ff309073e6f8799d7091d3",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\cisco-packet-tracer.jpg": 82236,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\cisco-packet-tracer.webp": 51860,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\cisco-packet-tracer.avif": 34708
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certs\\cisco-networking-basics.jpg": {
+      "srcHash": "5c99bc572a294020d2f2111f2d1a3aeaab54c009",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\cisco-networking-basics.jpg": 71124,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\cisco-networking-basics.webp": 43542,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certs\\cisco-networking-basics.avif": 29041
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\todo-demo.jpg": {
+      "srcHash": "fc4088f20edba16eb7c2922cb76409e6e27f8935",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\todo-demo.jpg": 65326,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\todo-demo.webp": 47928,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\todo-demo.avif": 35151
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\tic-tac-toe-demo.jpg": {
+      "srcHash": "59a578eb8a66a4c8f7e7f48dabfbf0e621abe61c",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\tic-tac-toe-demo.jpg": 3508,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\tic-tac-toe-demo.webp": 1936,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\tic-tac-toe-demo.avif": 708
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\school-management-demo.jpg": {
+      "srcHash": "2a7ae3d57b87494b9f069541137ec39485490abf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\school-management-demo.jpg": 28079,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\school-management-demo.webp": 26652,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\school-management-demo.avif": 16554
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\prempeh-college-crest.jpg": {
+      "srcHash": "296ae8aeb2d1bf8cd3c9bbd08008395299396823",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.jpg": 25547,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.webp": 21678,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.avif": 11316
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\knust-emblem.png": {
+      "srcHash": "516166ca717f4d438e98274f82a5dd6b20723be4",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.jpg": 265628,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.webp": 229540,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.avif": 96945
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\knust-emblem.jpg": {
+      "srcHash": "f33c9c8242e452625c27cf96e16e789a8fcba85b",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.jpg": 254964,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.webp": 217646,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.avif": 91231
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\inventory-demo.jpg": {
+      "srcHash": "272edd7b06b03ce310d05eac13dc6bce2f7dffaa",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\inventory-demo.jpg": 135270,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\inventory-demo.webp": 137978,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\inventory-demo.avif": 83608
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\gas-leak-demo.jpg": {
+      "srcHash": "088b207ff163bbb380adffba0b78f164687f0144",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\gas-leak-demo.jpg": 171395,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\gas-leak-demo.webp": 121672,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\gas-leak-demo.avif": 71315
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\emertxe-ev-thumbnail.jpg": {
+      "srcHash": "9881958ff8b298043d8b999594d04cd7aaf6aaf0",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\emertxe-ev-thumbnail.jpg": 179223,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\emertxe-ev-thumbnail.webp": 130148,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\emertxe-ev-thumbnail.avif": 75927
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\address-book-demo.jpg": {
+      "srcHash": "504f909f9f7fd46511a68de0ed5ae7fe3ed08272",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\address-book-demo.jpg": 38268,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\address-book-demo.webp": 18368,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\address-book-demo.avif": 18450
+      }
+    }
+  }
+}
