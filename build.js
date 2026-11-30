@@ -4,11 +4,12 @@
  * - Optimizes images (WebP/AVIF + compressed JPEG/PNG)
  * - Minifies CSS and JS
  * - Outputs to dist/ folder ready for deployment
+ * - Incremental: skips unchanged files based on mtime/size
  */
 
 import { glob } from 'glob';
 import sharp from 'sharp';
-import { readFileSync, writeFileSync, mkdirSync, existsSync, cpSync } from 'fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, cpSync, statSync } from 'fs';
 import { dirname, join, basename, extname } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -16,11 +17,41 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const DIST = join(__dirname, 'dist');
 const SRC = __dirname;
+const CACHE_FILE = join(DIST, '.build-cache.json');
+
+function loadCache() {
+  if (existsSync(CACHE_FILE)) {
+    try { return JSON.parse(readFileSync(CACHE_FILE, 'utf-8')); } catch { return {}; }
+  }
+  return {};
+}
+
+function saveCache(cache) {
+  mkdirSync(DIST, { recursive: true });
+  writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));
+}
+
+function getFileSig(filePath) {
+  try {
+    const s = statSync(filePath);
+    return `${s.mtimeMs}:${s.size}`;
+  } catch { return null; }
+}
+
+function isUpToDate(cache, srcPath, outputPaths) {
+  const srcSig = getFileSig(srcPath);
+  if (!srcSig) return false;
+  const cached = cache[srcPath];
+  if (!cached || cached.srcSig !== srcSig) return false;
+  return outputPaths.every(p => existsSync(p) && getFileSig(p) === cached.outSig?.[p]);
+}
 
 async function optimizeImages() {
   console.log('🖼️  Optimizing images...');
 
   const imageFiles = await glob('**/*.{jpg,jpeg,png}', { cwd: SRC, ignore: ['dist/**', 'node_modules/**', '.git/**'] });
+  const cache = loadCache();
+  let skipped = 0, processed = 0;
 
   // Pre-create all needed directories to avoid race conditions
   const dirs = new Set(imageFiles.map(f => join(DIST, dirname(f))));
@@ -33,68 +64,68 @@ async function optimizeImages() {
     const distDir = join(DIST, dirname(file));
     const name = basename(file, extname(file));
 
-    // Ensure output directory exists (defense against race conditions on Windows)
-    mkdirSync(distDir, { recursive: true });
-
-    const image = sharp(srcPath);
-    const metadata = await image.metadata();
-
-    // Determine quality based on image type
     const isCertificate = file.startsWith('certs/');
     const isThumbnail = file.startsWith('assets/') && file.includes('demo');
     const skipThumbnailAvif = isThumbnail && process.platform === 'win32';
     const isLogo = file.includes('logo') || file.includes('emblem') || file.includes('crest');
     const isPhoto = file === 'photo.jpg';
 
-    let jpegQuality = 82;
-    let webpQuality = 80;
-    let avifQuality = 55;
+    const outputs = [
+      join(distDir, `${name}.jpg`),
+      join(distDir, `${name}.webp`),
+      ...(skipThumbnailAvif ? [] : [join(distDir, `${name}.avif`)])
+    ];
 
-    if (isCertificate) {
-      jpegQuality = 85;
-      webpQuality = 90;
-      avifQuality = 65;
-    } else if (isThumbnail) {
-      jpegQuality = 78;
-      webpQuality = 75;
-      avifQuality = 50;
-    } else if (isLogo) {
-      jpegQuality = 90;
-      webpQuality = 95;
-      avifQuality = 70;
-    } else if (isPhoto) {
-      jpegQuality = 80;
-      webpQuality = 78;
-      avifQuality = 50;
+    if (isUpToDate(cache, srcPath, outputs)) {
+      skipped++;
+      continue;
     }
+
+    // Ensure output directory exists (defense against race conditions on Windows)
+    mkdirSync(distDir, { recursive: true });
+
+    const image = sharp(srcPath);
+    const metadata = await image.metadata();
+
+    let jpegQuality = 82, webpQuality = 80, avifQuality = 55;
+    if (isCertificate) { jpegQuality = 85; webpQuality = 90; avifQuality = 65; }
+    else if (isThumbnail) { jpegQuality = 78; webpQuality = 75; avifQuality = 50; }
+    else if (isLogo) { jpegQuality = 90; webpQuality = 95; avifQuality = 70; }
+    else if (isPhoto) { jpegQuality = 80; webpQuality = 78; avifQuality = 50; }
 
     // Optimized JPEG
     await image
       .jpeg({ quality: jpegQuality, mozjpeg: true, progressive: true })
-      .toFile(join(distDir, `${name}.jpg`));
+      .toFile(outputs[0]);
 
-    // WebP (better compression)
+    // WebP
     await image
       .webp({ quality: webpQuality, effort: 6, nearLossless: isCertificate })
-      .toFile(join(distDir, `${name}.webp`));
+      .toFile(outputs[1]);
 
-    // AVIF (best compression, slower decode)
-    // Skip thumbnail AVIF on Windows to avoid write issues there.
+    // AVIF
     if (!skipThumbnailAvif) {
       await image
         .avif({ quality: avifQuality, effort: 9 })
-        .toFile(join(distDir, `${name}.avif`));
+        .toFile(outputs[2]);
     }
 
-    const origSize = (await import('fs')).statSync(srcPath).size;
-    const jpgSize = (await import('fs')).statSync(join(distDir, `${name}.jpg`)).size;
-    const webpSize = (await import('fs')).statSync(join(distDir, `${name}.webp`)).size;
-    const avifSize = skipThumbnailAvif
-      ? null
-      : (await import('fs')).statSync(join(distDir, `${name}.avif`)).size;
+    const origSize = statSync(srcPath).size;
+    const jpgSize = statSync(outputs[0]).size;
+    const webpSize = statSync(outputs[1]).size;
+    const avifSize = skipThumbnailAvif ? null : statSync(outputs[2]).size;
+
+    // Update cache
+    const outSig = {};
+    outputs.forEach(p => { outSig[p] = getFileSig(p); });
+    cache[srcPath] = { srcSig: getFileSig(srcPath), outSig };
 
     console.log(`  ${file}: ${(origSize/1024).toFixed(1)}KB → JPG:${(jpgSize/1024).toFixed(1)}KB WebP:${(webpSize/1024).toFixed(1)}KB AVIF:${skipThumbnailAvif ? 'skipped' : `${(avifSize/1024).toFixed(1)}KB`} (savings: ${((1-webpSize/origSize)*100).toFixed(0)}%)`);
+    processed++;
   }
+
+  saveCache(cache);
+  if (skipped) console.log(`  ⏭️  Skipped ${skipped} unchanged image(s)`);
 }
 
 async function minifyCSS() {
