@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Emmanuel Akyea Ntow</title>
+<meta name="description" content="View or download the resume and full CV of Emmanuel Akyea Ntow, backend and cloud developer and KNUST Computer Engineering student.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="nav.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="resume.js" defer></script>
+</head>
+<body>
+<nav><div class="wrap"><b>E. A. Ntow</b><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><div class="nav-links" id="primary-nav"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html">Certificates</a><a href="skills.html">Skills</a><a href="resume.html" aria-current="page">Resume</a><a href="contact.html">Contact</a></div></div></nav>
+<main><section id="resume" class="resume-section"><div class="wrap">
+  <h2>Resume</h2>
+  <p class="resume-intro">Read my one-page resume here, or switch to the full CV. Both are PDFs you can open in a new tab or download.</p>
+
+  <div class="resume-toolbar">
+    <div class="resume-tabs" role="group" aria-label="Choose document">
+      <a class="resume-tab" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" data-doc="resume" aria-pressed="true">One-page resume</a>
+      <a class="resume-tab" href="resume/Emmanuel_Akyea_Ntow_CV.pdf" data-doc="cv" aria-pressed="false">Full CV</a>
+    </div>
+    <div class="resume-actions">
+      <a class="btn alt" id="resume-open" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+      <a class="btn main" id="resume-download" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" download="Emmanuel_Akyea_Ntow_Resume.pdf">Download PDF</a>
+    </div>
+  </div>
+
+  <div class="resume-viewer">
+    <iframe id="resume-frame" src="resume/Emmanuel_Akyea_Ntow_Resume.pdf#view=FitH" title="Emmanuel Akyea Ntow, one-page resume (PDF)" loading="lazy"></iframe>
+  </div>
+
+  <div class="resume-mobile-note">
+    <p>Your browser may not show PDFs inside the page. Open the <span id="resume-mobile-name">one-page resume</span> to read it full screen.</p>
+    <a class="btn main" id="resume-mobile-open" href="resume/Emmanuel_Akyea_Ntow_Resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+  </div>
+</div></section></main>
+<footer><div class="wrap">&copy; 2026 Emmanuel Akyea Ntow. KNUST.</div></footer>
+</body>
+</html>
