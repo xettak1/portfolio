@@ -222,7 +222,6 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .project-card{position:relative;overflow:hidden;border:1px solid rgba(244,242,232,.09);border-radius:12px;background:var(--board-deep)}
 .featured-card{display:grid;grid-template-rows:220px 1fr;min-height:550px}
 .featured-art{position:relative;overflow:hidden;display:grid;place-items:center}
-<<<<<<< HEAD
 .featured-art>span{position:absolute;top:1.1rem;left:1.2rem;font-size:.8rem;letter-spacing:.12em;color:rgba(244,242,232,.55)}
 .featured-video iframe{display:block;width:100%;height:100%;border:0;background:#111}
 .energy-art{background:radial-gradient(circle at 50% 48%,#36765b 0,#174d39 37%,#103a2c 72%)}
@@ -233,16 +232,6 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 .energy-orbit::after{inset:48px}
 .energy-orbit i{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--copper)}
 .energy-orbit i:nth-child(1){top:26px;left:27px}.energy-orbit i:nth-child(2){right:17px;top:91px}.energy-orbit i:nth-child(3){bottom:30px;left:68px}
-=======
-.featured-art>span{position:absolute;z-index:2;top:1.1rem;left:1.2rem;font-size:.8rem;letter-spacing:.12em;color:white;text-shadow:0 1px 5px rgba(0,0,0,.7)}
-.energy-art{background:#102b21}
-.energy-video-link{position:absolute;inset:0;display:block;color:white;text-decoration:none}
-.energy-video-link img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.78);transition:transform .35s ease,filter .35s ease}
-.energy-video-link::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(8,20,14,.72))}
-.energy-video-link:hover img{transform:scale(1.035);filter:brightness(.9)}
-.energy-video-link:focus-visible{outline:3px solid var(--copper);outline-offset:-3px}
-.energy-video-cta{position:absolute;z-index:1;bottom:1.1rem;left:1.2rem;display:inline-flex;align-items:center;gap:.55rem;font-size:.85rem;font-weight:600}
->>>>>>> c28e81080e9edecfb0abc9846b50061c0a265c17
 .stayhub-art{background:radial-gradient(circle at 48% 40%,#775f44,#433a2c 49%,#29291f)}
 .stayhub-window{
   position:relative;
