@@ -17,7 +17,7 @@ const resumeTabs = document.querySelectorAll(".resume-tab");
 const showResumeDoc = (key) => {
   const doc = resumeDocs[key];
   if (!doc || !resumeFrame) return;
-  resumeFrame.src = `${doc.file}#view=FitH`;
+  resumeFrame.src = doc.file;
   resumeFrame.title = `Emmanuel Akyea Ntow, ${doc.name} (PDF)`;
   document.getElementById("resume-open").href = doc.file;
   document.getElementById("resume-mobile-open").href = doc.file;
