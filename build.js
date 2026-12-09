@@ -255,7 +255,7 @@ async function copyHTML() {
 
 async function copyOtherAssets() {
   console.log('📦 Copying other assets...');
-  const otherFiles = await glob('**/*.{pdf,json,ico,svg,xml,txt}', { cwd: SRC, ignore: ['dist/**', 'node_modules/**', '.git/**', 'package*.json'] });
+  const otherFiles = await glob('**/*.{pdf,json,ico,svg,xml,txt}', { cwd: SRC, ignore: ['dist/**', 'node_modules/**', '.git/**', 'package*.json', 'resume-source/**'] });
   let skipped = 0;
 
   for (const file of otherFiles) {

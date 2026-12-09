@@ -1,10 +1,7 @@
 // Every document the Resume page can show, keyed by the tab's data-doc (also the URL hash).
 const resumeDocs = {
   cv: { file: "resume/Emmanuel_Akyea_Ntow_CV.pdf", name: "Full CV" },
-  resume: { file: "resume/Emmanuel_Akyea_Ntow_Resume.pdf", name: "One-page resume (Backend and Cloud)" },
-  "embedded-iot": { file: "resume/Emmanuel_Akyea_Ntow_Resume_Embedded_IoT.pdf", name: "Embedded Systems and IoT resume" },
-  "cloud-devops": { file: "resume/Emmanuel_Akyea_Ntow_Resume_Cloud_DevOps.pdf", name: "Cloud and DevOps resume" },
-  "network-security": { file: "resume/Emmanuel_Akyea_Ntow_Resume_Network_Security.pdf", name: "Network and Security resume" },
+  resume: { file: "resume/Emmanuel_Akyea_Ntow_Resume.pdf", name: "One-page resume" },
 };
 const DEFAULT_DOC = "cv";
 

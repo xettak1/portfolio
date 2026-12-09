@@ -2,116 +2,122 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Emmanuel Akyea Ntow, Backend and Cloud Developer, Resume</title>
+<title>Emmanuel Akyea Ntow, Resume</title>
 <!--
-  Source for resume/Emmanuel_Akyea_Ntow_Resume.pdf (one page, A4).
+  Main resume. Source for resume/Emmanuel_Akyea_Ntow_Resume.pdf (one page, A4).
   Re-export after editing:
     msedge --headless --disable-gpu --no-pdf-header-footer
       --print-to-pdf=resume/Emmanuel_Akyea_Ntow_Resume.pdf resume-source/resume.html
   Keep it on one page, and keep phone numbers and referee details out of it: the PDF is public.
 -->
 <style>
-  @page{size:A4;margin:11mm 14mm 10mm}
+  @page{size:A4;margin:10mm 14mm 10mm}
   *{box-sizing:border-box;margin:0;padding:0}
   html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{font:9.6pt/1.38 Calibri,"Segoe UI",Arial,sans-serif;color:#1d2522}
-  a{color:inherit;text-decoration:none}
-  header{padding-bottom:6pt;border-bottom:2pt solid #0E3B2C}
-  h1{font:700 21pt/1.05 Cambria,Georgia,serif;color:#0E3B2C;letter-spacing:-.2pt}
-  .role{margin-top:2pt;font-size:11pt;font-weight:700;color:#A86F35}
-  .contact{margin-top:4pt;font-size:9.1pt;color:#3d4a45}
-  .contact span+span::before{content:"|";margin:0 5pt;color:#A86F35}
-  h2{margin:7.5pt 0 3pt;padding-bottom:1.5pt;border-bottom:.6pt solid #c9b49a;font:700 10.2pt Cambria,Georgia,serif;color:#0E3B2C;letter-spacing:.6pt;text-transform:uppercase}
-  p{margin:0}
-  .skills{display:grid;grid-template-columns:max-content 1fr;gap:1.2pt 8pt}
-  .skills dt{font-weight:700}
-  .item{margin-top:3.8pt}
-  .item:first-of-type{margin-top:0}
+  body{font:9.6pt/1.3 Calibri,Carlito,"Segoe UI",Arial,sans-serif;color:#222}
+  a{color:#1F4E79;text-decoration:underline}
+  header{text-align:center}
+  h1{font:700 23pt/1.1 Calibri,Carlito,"Segoe UI",Arial,sans-serif;color:#1d2a38}
+  .contact{margin-top:2pt;font-size:9.6pt;color:#555}
+  .contact span+span::before{content:"|";margin:0 6pt;color:#777}
+  h2{margin:7pt 0 3pt;padding-bottom:1pt;border-bottom:1pt solid #1F4E79;font-size:11pt;font-weight:700;color:#1F4E79;text-transform:uppercase}
+  .item{margin-top:3.5pt}
+  h2+.item{margin-top:0}
   .line{display:flex;justify-content:space-between;gap:10pt}
-  .line b{font-weight:700}
-  .meta{flex:0 0 auto;color:#4d5a55;font-size:9.1pt}
-  .sub{color:#4d5a55}
-  ul{margin:1.5pt 0 0 12pt}
-  li{margin-top:.8pt;padding-left:1pt}
-  li::marker{color:#A86F35}
+  .meta{flex:0 0 auto;color:#666}
+  .sub{color:#666}
+  ul{margin:1pt 0 0 15pt}
+  li{margin-top:.5pt;padding-left:2pt}
+  .rows .line{margin-top:1pt}
+  .skills p{margin-top:.5pt}
 </style>
 </head>
 <body>
 <header>
   <h1>Emmanuel Akyea Ntow</h1>
-  <p class="role">Backend and Cloud Developer</p>
-  <p class="contact"><span>Kumasi, Ghana (available for remote and freelance work)</span><span><a href="mailto:akyeantowemmanuel@gmail.com">akyeantowemmanuel@gmail.com</a></span></p>
-  <p class="contact"><span><a href="https://eantow-dev.me">eantow-dev.me</a></span><span><a href="https://github.com/xettak1">github.com/xettak1</a></span><span><a href="https://www.linkedin.com/in/ntowemmaakyea1979">linkedin.com/in/ntowemmaakyea1979</a></span></p>
+  <p class="contact"><span>Kumasi, Ghana</span><span>akyeantowemmanuel@gmail.com</span><span><a href="https://www.linkedin.com/in/ntowemmaakyea1979">linkedin.com/in/ntowemmaakyea1979</a></span><span><a href="https://eantow-dev.me">eantow-dev.me</a></span></p>
 </header>
 
-<h2>Summary</h2>
-<p>Fourth-year Computer Engineering student at KNUST who builds and deploys backend services and cloud infrastructure. Built the Django REST backend for StayHub (17 models in a 24-table PostgreSQL schema, two-factor login, SMS verification), configured AWS VPC and EC2 environments as a cloud engineering intern, and built the Docker infrastructure for a 48-hour hackathon project. Also sets up MQTT and ThingsBoard integrations for IoT devices.</p>
+<h2>Professional Summary</h2>
+<p>Fourth-year Computer Engineering student at KNUST with hands-on experience in embedded systems, IoT, cloud infrastructure and backend development. Built an Edge AI EV charging optimizer on ESP32, a Django REST backend for a 10-person team project, and AWS environments during internships. Strong foundation in C/C++ and Python.</p>
 
-<h2>Technical Skills</h2>
-<dl class="skills">
-  <dt>Backend and Cloud</dt><dd>Django, Django REST Framework, Flask, PostgreSQL, SQL, Docker, AWS (VPC, EC2, IoT Core), Azure, Vercel, Linux, domain and DNS setup (Namecheap)</dd>
-  <dt>Workflow</dt><dd>Git and GitHub, branching workflows, REST API documentation</dd>
-  <dt>Languages</dt><dd>Python, C, C++, HTML/CSS</dd>
-  <dt>Networking and Security</dt><dd>Cisco Packet Tracer, network security, vulnerability assessment</dd>
-  <dt>IoT and Embedded</dt><dd>MQTT, ThingsBoard, ESP32, Arduino, MSP430</dd>
-</dl>
-
-<h2>Projects</h2>
+<h2>Education</h2>
 <div class="item">
-  <div class="line"><p><b>StayHub Hotel Management System</b> <span class="sub">| Backend Developer, team of 10</span></p><span class="meta">Django, DRF, PostgreSQL</span></div>
-  <ul>
-    <li>Designed and migrated 17 application models within a 24-table PostgreSQL schema.</li>
-    <li>Built the REST APIs and wrote the API documentation and setup guides used by the frontend team.</li>
-    <li>Implemented email-based two-factor login, SMS phone verification and Brevo notifications for bookings and alerts.</li>
-    <li>Set up the team's Git branching workflow on GitHub.</li>
-  </ul>
+  <div class="line"><p><b>BSc. Computer Engineering</b>, Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana</p><span class="meta">Expected Sep 2027</span></div>
+  <p class="sub">Relevant coursework: Data Structures and Algorithms, Microcontrollers, Operating Systems, Database Management Systems, Digital Systems Design (VHDL), Control Systems</p>
 </div>
 <div class="item">
-  <div class="line"><p><b>Adapt, Rohde &amp; Schwarz 48-Hour Hackathon (KNUST)</b> <span class="sub">| DevOps and AI Integration</span></p><span class="meta">Docker, Gemini API</span></div>
-  <ul>
-    <li>Built the Docker infrastructure and a Gemini-powered adaptive quiz engine with three question-variant modes and server-side answer caching.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="line"><p><b>ESP32 Real-Time Gas Leak Detection and Alert System</b></p><span class="meta">Embedded C, IoT</span></div>
-  <ul>
-    <li>Programmed an ESP32 with MQ-2 gas sensors and Telegram bot alerts that notify operators when gas levels pass a hazardous threshold.</li>
-  </ul>
+  <div class="line"><p><b>W.A.S.S.C.E. (General Science)</b>, Prempeh College, Kumasi, Ghana</p><span class="meta">Mar 2021 – Sep 2023</span></div>
 </div>
 
-<h2>Experience</h2>
+<h2>Professional Experience</h2>
 <div class="item">
-  <div class="line"><p><b>Edge AI and IoT Engineering Intern</b>, Emertxe (remote)</p><span class="meta">Aug 2026 – Sep 2026</span></div>
+  <div class="line"><p><b>Edge AI and IoT Engineering Intern</b>, Emertxe</p><span class="meta">Aug 2026 – Sep 2026</span></div>
   <ul>
-    <li>Built the Edge AI Smart EV Charging Station Optimizer: ESP32 devices running local optimization algorithms, with C++ modules for telemetry, networking and RPC.</li>
+    <li>Completed an online IoT internship focused on practical implementation and built the Edge AI Smart EV Charging Station Optimizer.</li>
+    <li>Integrated ESP32 microcontrollers with local optimization algorithms and C++ firmware modules for edge AI, telemetry, networking and RPC.</li>
   </ul>
 </div>
 <div class="item">
-  <div class="line"><p><b>C/C++ Software Programming Intern</b>, SaiKet Systems (remote)</p><span class="meta">May 2026 – Jun 2026</span></div>
+  <div class="line"><p><b>C/C++ Software Programming Intern</b>, SaiKet Systems</p><span class="meta">May 2026 – Jun 2026</span></div>
   <ul>
-    <li>Developed modular console utilities, an inventory management system and productivity applications using object-oriented design.</li>
+    <li>Developed modular console utilities, an inventory management system and productivity applications in C/C++.</li>
+    <li>Applied object-oriented design and improved memory management practices to make programs faster and more reliable.</li>
   </ul>
 </div>
 <div class="item">
-  <div class="line"><p><b>Cloud Engineering Intern</b>, TechnoHacks (remote)</p><span class="meta">Nov 2025 – Dec 2025</span></div>
+  <div class="line"><p><b>Cloud Engineering Intern</b>, TechnoHacks</p><span class="meta">Nov 2025 – Dec 2025</span></div>
   <ul>
     <li>Configured AWS Virtual Private Cloud environments, including subnets, route tables and security groups.</li>
     <li>Provisioned and managed EC2 instances to deploy scalable server environments.</li>
   </ul>
 </div>
 
-<h2>Education</h2>
+<h2>Key Projects</h2>
 <div class="item">
-  <div class="line"><p><b>BSc. Computer Engineering</b>, Kwame Nkrumah University of Science and Technology (KNUST), Kumasi</p><span class="meta">Expected Sep 2027</span></div>
-  <p class="sub">Coursework: Data Structures and Algorithms, Database Management Systems, Operating Systems, Distributed Computing</p>
+  <div class="line"><p><b>StayHub Hotel Management System</b> <span class="sub">&nbsp;|&nbsp;</span> Backend Developer, team of 10</p><span class="meta">Django, DRF, PostgreSQL</span></div>
+  <ul>
+    <li>Designed and migrated 17 application models within a 24-table relational schema.</li>
+    <li>Built REST APIs and wrote the API documentation used by the frontend team.</li>
+    <li>Implemented email-based 2FA, SMS phone verification and Brevo notifications for bookings and alerts.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><p><b>ESP32 Real-Time Gas Leak Detection and Alert System</b></p><span class="meta">Embedded C, IoT</span></div>
+  <ul>
+    <li>Programmed an ESP32 with MQ-2 gas sensors and an I2C LCD for local readout.</li>
+    <li>Configured Telegram bot alerts that notify operators when gas levels pass a hazardous threshold.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><p><b>Adapt, Rohde &amp; Schwarz 48-Hour Hackathon (KNUST)</b> <span class="sub">&nbsp;|&nbsp;</span> DevOps and AI Integration</p><span class="meta">Docker, Gemini API</span></div>
+  <ul>
+    <li>Built the Docker infrastructure and a Gemini-powered adaptive quiz engine with three question-variant modes and server-side answer caching.</li>
+  </ul>
 </div>
 
-<h2>Certifications</h2>
-<div class="item"><div class="line"><p>Docker for Beginners: A Hands-On Practice Course, Udemy</p><span class="meta">May 2026</span></div></div>
-<div class="item"><div class="line"><p>Google Cybersecurity Professional Certificate, Coursera (in progress)</p><span class="meta">Jun 2026 – present</span></div></div>
-<div class="item"><div class="line"><p>Cisco Networking Academy (Networking Basics, Packet Tracer) and Complete Network Hacking Course</p><span class="meta">Oct 2025</span></div></div>
+<h2>Certifications and Training</h2>
+<div class="rows">
+  <div class="line"><p>Google Cybersecurity Professional Certificate, Coursera (in progress)</p><span class="meta">Jun 2026 – present</span></div>
+  <div class="line"><p>Docker for Beginners: A Hands-On Practice Course, Udemy</p><span class="meta">May 2026</span></div>
+  <div class="line"><p>Complete Network Hacking Course and Cisco Networking Academy (Networking Basics, Packet Tracer)</p><span class="meta">Oct 2025</span></div>
+  <div class="line"><p>ALX AI Career Essentials and Virtual Assistant, ALX Africa</p><span class="meta">2024</span></div>
+</div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> C, C++, Python, HTML/CSS</p>
+  <p><b>Backend and Cloud:</b> Django, Django REST Framework, Flask, PostgreSQL, SQL, Docker, AWS (VPC, EC2), Linux, Git and GitHub</p>
+  <p><b>Embedded and IoT:</b> ESP32, Arduino, MSP430, MQTT, ThingsBoard, KiCad, SolidWorks</p>
+  <p><b>Networking and Security:</b> Cisco Packet Tracer, Network Security, Vulnerability Assessment</p>
+</div>
 
 <h2>Leadership</h2>
-<p>Deputy Head of Research, Writers and Debaters' Society, and General Overseer, Pearson House, Prempeh College (2022 – 2023)</p>
+<div class="item">
+  <div class="line"><p><b>Deputy Head of Research</b>, Writers and Debaters’ Society, Prempeh College</p><span class="meta">Aug 2022 – Jul 2023</span></div>
+  <ul>
+    <li>Led the research team, edited all competition scripts and trained members in research and editing.</li>
+  </ul>
+</div>
 </body>
 </html>

@@ -172,8 +172,6 @@ footer{padding:2.5rem 0;border-top:1px solid var(--mask);color:var(--silk-dim);f
 /* Resume page */
 .resume-intro{max-width:56ch;margin-bottom:1.5rem;color:var(--silk-dim)}
 .resume-groups{display:grid;grid-template-columns:auto 1fr;gap:1.25rem 2.5rem;margin-bottom:1.5rem}
-.resume-group-title{margin-bottom:.6rem;color:var(--silk-dim);font:600 .85rem var(--body);letter-spacing:.08em;text-transform:uppercase}
-.resume-tab-note{margin-left:.4rem;font-weight:400;opacity:.8}
 .resume-current{margin:0;color:var(--silk-dim)}
 .resume-current b{color:var(--silk)}
 .resume-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem}
