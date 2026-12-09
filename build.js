@@ -19,7 +19,7 @@ const __dirname = dirname(__filename);
 const DIST = join(__dirname, 'dist');
 const SRC = __dirname;
 const CACHE_FILE = join(__dirname, '.build-cache.json');
-const VERSION = 2; // bump to invalidate all cached entries
+const VERSION = 3; // bump to invalidate all cached entries
 
 const written = new Set(); // absolute paths intentionally produced this build
 
@@ -83,8 +83,10 @@ async function optimizeImages() {
     const isLogo = file.includes('logo') || file.includes('emblem') || file.includes('crest');
     const isPhoto = file === 'photo.jpg';
 
+    // Transparent PNGs (logos) stay PNG so the transparency survives; everything else becomes JPEG.
+    const keepPng = extname(file).toLowerCase() === '.png';
     const outputs = [
-      join(distDir, `${name}.jpg`),
+      join(distDir, `${name}.${keepPng ? 'png' : 'jpg'}`),
       join(distDir, `${name}.webp`),
       ...(skipThumbnailAvif ? [] : [join(distDir, `${name}.avif`)])
     ];
@@ -99,7 +101,8 @@ async function optimizeImages() {
 
     mkdirSync(distDir, { recursive: true });
 
-    const image = sharp(srcPath);
+    // Logos are shown at most ~150px tall: cap them at 480px so retina screens stay sharp.
+    const image = isLogo ? sharp(srcPath).resize({ height: 480, width: 480, fit: 'inside', withoutEnlargement: true }) : sharp(srcPath);
 
     let jpegQuality = 82, webpQuality = 80, avifQuality = 55;
     if (isCertificate) { jpegQuality = 85; webpQuality = 90; avifQuality = 65; }
@@ -107,16 +110,20 @@ async function optimizeImages() {
     else if (isLogo) { jpegQuality = 90; webpQuality = 95; avifQuality = 70; }
     else if (isPhoto) { jpegQuality = 80; webpQuality = 78; avifQuality = 50; }
 
-    await image
-      .jpeg({ quality: jpegQuality, mozjpeg: true, progressive: true })
-      .toFile(outputs[0]);
+    if (keepPng) {
+      await image.clone().png({ compressionLevel: 9, palette: true, quality: 90 }).toFile(outputs[0]);
+    } else {
+      await image.clone()
+        .jpeg({ quality: jpegQuality, mozjpeg: true, progressive: true })
+        .toFile(outputs[0]);
+    }
 
-    await image
+    await image.clone()
       .webp({ quality: webpQuality, effort: 6, nearLossless: isCertificate })
       .toFile(outputs[1]);
 
     if (!skipThumbnailAvif) {
-      await image
+      await image.clone()
         .avif({ quality: avifQuality, effort: 9 })
         .toFile(outputs[2]);
     }

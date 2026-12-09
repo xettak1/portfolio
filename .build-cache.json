@@ -1,53 +1,67 @@
 {
-  "version": 2,
+  "version": 3,
   "entries": {
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\skills.html": {
-      "srcHash": "8c5d07b32ae0683889d543b28b40e8cff314da52",
+      "srcHash": "5fb0e921113ce12d6e4309e724dd055c1a7f5344",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\skills.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\skills.html": 2430
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\skills.html": 2564
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume.html": {
+      "srcHash": "a5f0d7d02073e4a0f2d4ec98c581b039a412cecf",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume.html",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume.html": 4047
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\projects.html": {
-      "srcHash": "7fb58373e80efe6e6f6c7e16119705009d5f0030",
+      "srcHash": "e068082be8be1c0e8d3dded517b19b648fb77c2a",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\projects.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\projects.html": 18277
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\projects.html": 18508
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\index.html": {
-      "srcHash": "7bbaa4e654dbcbbb5b54d616d3cfb573ba62c65a",
+      "srcHash": "800c5e9060844b18a84ebd0403286fd897eb5360",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\index.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\index.html": 6986
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\index.html": 7025
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\experience.html": {
-      "srcHash": "b520d50058c68e38d2c5014e3ec251afd7fc108a",
+      "srcHash": "64e09d349fdd994e9c8a83d90bfe25fcfac4c36f",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\experience.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\experience.html": 4107
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\experience.html": 4241
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\education.html": {
-      "srcHash": "32b06a286ef17de22096b7410d33281562ee6f45",
+      "srcHash": "813bd986105b4feca3edd6583253e3dbbfa07cc1",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\education.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\education.html": 3357
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\education.html": 3562
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\contact.html": {
-      "srcHash": "38c052f9a945615bd18b9f2040b3959f60ea9841",
+      "srcHash": "927c03e9ae758a5231a1eaa6fd9b873a1eac4305",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\contact.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\contact.html": 3222
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\contact.html": 3374
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\certificates.html": {
-      "srcHash": "bdd4c809b3b6b87dcce8068f4edaf1029a65d7c4",
+      "srcHash": "98eaaf1e7bf204dc8079c31e6fd95c7682c58dd3",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.html",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.html": 12626
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\certificates.html": 12717
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume.js": {
+      "srcHash": "7f240794be8ef903d615da9aede1ef4baa4e71e5",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume.js",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume.js": 1602
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\nav.js": {
@@ -72,31 +86,59 @@
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\style.css": {
-      "srcHash": "d70542159e068e8fcf5d640156ba950a3a4fc073",
+      "srcHash": "ffcaab566fdc48e6f382e0c3a508b9d99b4b4b03",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\style.css",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\style.css": 34057
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\style.css": 34521
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\vercel.json": {
-      "srcHash": "7730aca5b791287a4fce7befe0775575ee96699f",
+      "srcHash": "25114894b5b33fe094160f6850af80fd7e80e4c2",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\vercel.json",
       "outSizes": {
         "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\vercel.json": 1005
       }
     },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\favicon.svg": {
+      "srcHash": "26a4d2a44b83b1fd092aeaa3c2c784583bc705a8",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\favicon.svg",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\favicon.svg": 846
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_Resume_Network_Security.pdf": {
+      "srcHash": "292f50d53c4bfc5b66a2866f56f1d2c3fd8234bb",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume_Network_Security.pdf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume_Network_Security.pdf": 76810
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_Resume_Embedded_IoT.pdf": {
+      "srcHash": "221dfab0642a9bedc7213e9eca7ea536105008e0",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume_Embedded_IoT.pdf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume_Embedded_IoT.pdf": 79291
+      }
+    },
+    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_Resume_Cloud_DevOps.pdf": {
+      "srcHash": "dd49943aa940797680b708d3fe2385aa5efc7064",
+      "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume_Cloud_DevOps.pdf",
+      "outSizes": {
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume_Cloud_DevOps.pdf": 80918
+      }
+    },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf": {
-      "srcHash": "6bc05a66ea32ee48a229930e97da0471ca03cec4",
+      "srcHash": "b919ff7f37cb8f3a4bf06fdcabaaa65150f0183b",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf": 46174
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_Resume.pdf": 83068
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\resume\\Emmanuel_Akyea_Ntow_CV.pdf": {
-      "srcHash": "519fe34133b3971fec47d17a9b464e54422ee288",
+      "srcHash": "b8999f28acba1b3c5bd2c478fa995e31c03365ee",
       "distPath": "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_CV.pdf",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_CV.pdf": 54816
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\resume\\Emmanuel_Akyea_Ntow_CV.pdf": 53744
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\photo.jpg": {
@@ -214,25 +256,17 @@
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\prempeh-college-crest.jpg": {
       "srcHash": "296ae8aeb2d1bf8cd3c9bbd08008395299396823",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.jpg": 25547,
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.webp": 21678,
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.avif": 11316
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.jpg": 23616,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.webp": 18692,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\prempeh-college-crest.avif": 9428
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\knust-emblem.png": {
       "srcHash": "516166ca717f4d438e98274f82a5dd6b20723be4",
       "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.jpg": 265628,
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.webp": 229540,
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.avif": 96945
-      }
-    },
-    "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\knust-emblem.jpg": {
-      "srcHash": "f33c9c8242e452625c27cf96e16e789a8fcba85b",
-      "outSizes": {
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.jpg": 254964,
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.webp": 217646,
-        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.avif": 91231
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.png": 37923,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.webp": 53054,
+        "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\dist\\assets\\knust-emblem.avif": 25540
       }
     },
     "D:\\ACADEMIC\\certificates\\resume\\ntow-portfolio\\assets\\inventory-demo.jpg": {
